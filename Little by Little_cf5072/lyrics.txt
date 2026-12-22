@@ -1,0 +1,61 @@
+标题 (Title): Little by Little
+作者 (Artist): felicity1312
+UUID: cf50725d-6200-40f0-8039-f5e4c37f3568
+模型版本 (Model): V6
+风格标签 (Tags): indie pop, bedroom pop, alternative rock
+原始链接 (Source): https://suno.com/song/cf50725d-6200-40f0-8039-f5e4c37f3568?sh=K98KDVPwBvPBE39x
+
+--- 歌词与创作提示词 (Lyrics / Prompt) ---
+[Intro]
+
+La la la, la la la
+Here we go again
+
+[Verse 1]
+
+Coffee cold, the sky is blue
+Nothing much I have to do
+Let the whole world run ahead
+I'll stay here and hum instead
+
+[Chorus]
+
+Little by little
+Day by day
+Let the big world spin away
+Take it easy, take it slow
+I've got nowhere else to go
+
+Little by little
+I'll be fine
+All the little stars are mine
+La la la, la la la
+I'm alright, I'm alright
+
+[Verse 2]
+
+Old guitar and worn-out shoes
+I can sing away the blues
+Even when the flowers fall
+I don't have to have it all
+
+[Chorus]
+
+Little by little
+Day by day
+Let the big world spin away
+Take it easy, take it slow
+I've got nowhere else to go
+
+[Bridge]
+
+No big plans
+No perfect days
+I like life
+In little ways
+
+[Outro]
+
+La la la, la la la
+Little by little
+I'm alright
